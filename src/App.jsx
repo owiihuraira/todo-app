@@ -20,7 +20,7 @@ function App() {
     const newTasks = tasks.filter((task) => task.id !== id);
     setTasks(newTasks);
   };
-x
+  
   const handleToggle = (id) => {
     const updatedTasks = tasks.map((t) => t.id === id ? { ...t, completed: !t.completed } : t)
     setTasks(updatedTasks)
